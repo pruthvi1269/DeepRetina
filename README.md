@@ -21,7 +21,7 @@ to assist in early retinal disease screening and analysis.
 - User Registration
 - Login System
 - Password Recovery via Email
-- Session Management
+- Session Managemernt
 
 ---
 
