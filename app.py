@@ -23,7 +23,6 @@ import datetime
 import matplotlib.cm as cm
 
 import cv2
-import cv2
 
 import tensorflow as tf
 
